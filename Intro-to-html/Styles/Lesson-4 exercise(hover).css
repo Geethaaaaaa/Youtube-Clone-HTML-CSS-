@@ -1,0 +1,145 @@
+.subscribe-button {
+  background-color: rgb(200, 0, 0);
+  color: white;
+  border: none; 
+  height: 36px;
+  width: 105px;
+  border-radius: 2px;
+  cursor: pointer; 
+  margin-right: 8px;
+  transition: opacity 0.15s;
+
+}
+
+.subscribe-button:hover{
+opacity: 0.7;
+
+}
+
+.subscribe-button:active{
+  opacity: 0.5;
+}
+
+ .join-button {
+  background-color: white;
+  color: rgb(41, 118, 211);
+  border-style: solid;
+  border-color: rgb(41, 118, 211);
+  border-radius: 2px;
+  height: 36px;
+  width: 60px;
+  border-width: 1px;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+  margin-right: 8px;
+ }
+ 
+ .join-button:hover{
+ background-color: rgb(41, 118, 211);
+ color: white;
+
+ }
+
+ .join-button:active {
+    opacity: 0.8;
+ }
+
+ .tweet-button {
+  background-color: rgb(2, 158, 255);
+  color: white;
+  border-radius: 18px;
+  font-size: 15px;
+  font-weight: bold;
+  border-color: rgb(2, 158, 255);
+  border-style: solid;
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+
+ }
+
+ .tweet-button:hover {
+  box-shadow: 3px 5px 10px rgb(202, 200, 200);
+
+ }
+
+ .tweet-button:active {
+  opacity: 0.5;
+ }
+
+ .back-button {
+  padding-left: 8px;
+  padding-right: 8px;
+  padding-top: 8px;
+  padding-bottom:8px;
+  margin-right: 8px;
+
+ }
+
+ .next-button{
+  padding-left: 6px;
+  padding-right: 6px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin-left: 8px;
+
+ }
+
+ .stretch-button{
+  background-color: green;
+  color: white;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border-style: solid;
+  border-color: green;
+  transition: 0.15s;
+  cursor: pointer;
+
+ }
+ 
+ .stretch-button:hover {
+  padding-left: 36px;
+  padding-right:36px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+
+ }
+
+ .shadow-button {
+  background-color: green;
+  color: white;
+  border: none;
+  font-size: 18px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 16px;
+  padding-right: 16px;
+  cursor: pointer;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.shadow-button:active {
+  margin-top: 3px;
+  margin-left: 3px;
+  box-shadow: none;
+}
+
+.one-button{
+  background-color: green;
+  color: white;
+  border-color: green;
+ border-style: solid;
+ margin-left: 8px;
+
+}
+
+.one-button:hover{
+  padding-left: 20px;
+  padding-right: 20px;
+
+}
